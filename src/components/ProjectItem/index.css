@@ -1,0 +1,21 @@
+.image{
+    margin-top: 50px;
+    width: 230px;
+    height: 230px;
+    border-radius: 10px;
+}
+li{
+    list-style-type: none;
+    margin: 10px;
+}
+.text-container{
+     width: 230px;
+    height: 230px;
+}
+.head{
+    font-size: 25px;
+
+}
+.para{
+    font-size: 17px;
+}

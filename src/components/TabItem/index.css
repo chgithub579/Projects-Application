@@ -1,0 +1,14 @@
+.list-container{
+     margin:15px;
+}
+.button{
+    font-size: 20px;
+    padding: 10px;
+    border: none;
+    background-color: transparent;
+    color: grey;
+}
+.active-tab-classname{
+    text-decoration: underline;
+    color: black;
+}
